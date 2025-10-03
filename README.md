@@ -4,7 +4,7 @@ Eine umfassende Sammlung von AI-Prompts für verschiedene kreative und technisch
 
 ## 📚 Inhalt
 
-Dieses Repository ist in sechs Hauptkategorien unterteilt:
+Dieses Repository ist in sieben Hauptkategorien unterteilt:
 
 1. **[Bildgenerierung](01_image_prompts.md)** - Prompts für DALL-E, Midjourney, Stable Diffusion und andere Bildgeneratoren
 2. **[Videogenerierung](02_video_prompts.md)** - Prompts für Sora, Runway Gen-3, Kling und andere Video-AI-Modelle
@@ -12,6 +12,7 @@ Dieses Repository ist in sechs Hauptkategorien unterteilt:
 4. **[Textgenerierung](04_text_prompts.md)** - Prompts für ChatGPT, Claude, Llama und andere LLMs
 5. **[Programmierung & Code](05_programming_prompts.md)** - Prompts für GitHub Copilot, Code-Generierung und Debugging
 6. **[Chatbots & Assistenten](06_chatbot_prompts.md)** - Persona-Design und Verhaltensregeln für AI-Assistenten
+7. **[OpenAI Prompt Engineering](07_openai_prompts.md)** - Offizielle OpenAI-Strategien, Best Practices und Academy Prompts
 
 ## 🚀 Wie man diese Bibliothek nutzt
 
@@ -54,6 +55,7 @@ Beiträge zu dieser Bibliothek sind willkommen! Wenn Sie:
 
 Diese Bibliothek basiert auf einer umfangreichen Recherche aus verschiedenen Quellen:
 
+- **OpenAI** - Offizielle Prompt Engineering Dokumentation und Academy
 - invideo.io - AI Image Prompts
 - Metaverse Post - Stable Diffusion Prompts
 - Medium (Travis Nicholson) - Suno AI Music Prompts
@@ -61,6 +63,7 @@ Diese Bibliothek basiert auf einer umfangreichen Recherche aus verschiedenen Que
 - Zapier - AI Prompt Templates
 - GitHub - Awesome Claude Prompts
 - Harvard University - AI Prompts Guide
+- RunwayML - Video Generation Guides
 - Und viele weitere (siehe jeweilige Kategorie-Dateien)
 
 ## 📄 Lizenz
